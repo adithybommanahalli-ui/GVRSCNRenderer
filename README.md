@@ -90,3 +90,15 @@ renderer.trackingFeatureMaterial = ...
 ---
 
 3D Model in demo GIF: [Rempart Walls scenery 1 - Fougères castle](https://sketchfab.com/models/ac1367f3ec3d48c4b6a56e0117f20761) by [noxfcna](https://sketchfab.com/noxfcna) is licensed under [CC Attribution](http://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## About this fork
+
+This repository is a fork of [palle-k/GVRSCNRenderer](https://github.com/palle-k/GVRSCNRenderer).
+
+For the local Xcode project, inspect the [Podfile](Podfile) for the GVRKit dependency and open the [workspace](GVRSCNRenderer.xcworkspace/) after installing pods. The [podspec](GVRSCNRenderer.podspec) describes the library for CocoaPods consumers.
+
+## Author of the fork notes
+
+Aditya Basavaraj
